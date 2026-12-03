@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 504" width="900" height="504" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="14" xml:space="preserve" style="white-space:pre">
+<defs>
+  <linearGradient id="g" x1="0" x2="1" spreadMethod="reflect"><stop offset="0" stop-color="#00d4ff"/><stop offset="1" stop-color="#00ff9c"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0;0 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+  <radialGradient id="halo" cx=".5" cy="0" r=".7"><stop offset="0" stop-color="#00d4ff" stop-opacity=".22"/><stop offset="1" stop-color="#00d4ff" stop-opacity="0"/></radialGradient>
+  <filter id="glow" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#00d4ff" stroke-opacity=".07"/></pattern>
+  <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".25"/></pattern>
+  <clipPath id="frame"><rect width="900" height="504" rx="16"/></clipPath>
+</defs>
+<style>
+  .title{animation:title 1s cubic-bezier(.2,.8,.2,1) both}
+  @keyframes title{0%{opacity:0;transform:translateY(12px)}35%{opacity:1}45%{opacity:.3}60%,100%{opacity:1;transform:none}}
+  .tag{animation:fade .6s .35s both}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  .ab{opacity:0;mix-blend-mode:screen;animation:ab 5s 1.2s infinite}
+  .ab.b{animation-delay:1.25s}
+  @keyframes ab{0%,90%,100%{opacity:0;transform:none}91%{opacity:.85;transform:translateX(-6px)}93%{opacity:.85;transform:translateX(4px)}95%{opacity:0}}
+  .blink{animation:blink 1s steps(1,end) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .sweep{animation:sweep 4.5s linear infinite}
+  @keyframes sweep{from{transform:translateY(-80px)}to{transform:translateY(504px)}}
+  .ty{animation:ty 9.00s linear infinite}@keyframes ty{0%{transform:translateX(0)}10.006%{transform:translateX(0);animation-timing-function:steps(41,end)}30.517%{transform:translateX(344.4px)}100%{transform:translateX(344.4px)}}.cur{animation:cur 9.00s step-end infinite}@keyframes cur{0%{opacity:1}32.185%{opacity:0}100%{opacity:0}}.l0{animation:l0 9.00s step-end infinite}@keyframes l0{0%{opacity:0}34.408%{opacity:1}100%{opacity:1}}.l1{animation:l1 9.00s step-end infinite}@keyframes l1{0%{opacity:0}35.409%{opacity:1}100%{opacity:1}}.l2{animation:l2 9.00s step-end infinite}@keyframes l2{0%{opacity:0}36.409%{opacity:1}100%{opacity:1}}.l3{animation:l3 9.00s step-end infinite}@keyframes l3{0%{opacity:0}37.410%{opacity:1}100%{opacity:1}}.l4{animation:l4 9.00s step-end infinite}@keyframes l4{0%{opacity:0}38.410%{opacity:1}100%{opacity:1}}.l5{animation:l5 9.00s step-end infinite}@keyframes l5{0%{opacity:0}39.411%{opacity:1}100%{opacity:1}}.l6{animation:l6 9.00s step-end infinite}@keyframes l6{0%{opacity:0}40.411%{opacity:1}100%{opacity:1}}.l7{animation:l7 9.00s step-end infinite}@keyframes l7{0%{opacity:0}41.412%{opacity:1}100%{opacity:1}}.l8{animation:l8 9.00s step-end infinite}@keyframes l8{0%{opacity:0}42.412%{opacity:1}100%{opacity:1}}.l9{animation:l9 9.00s step-end infinite}@keyframes l9{0%{opacity:0}43.413%{opacity:1}100%{opacity:1}}.end{animation:end 9.00s step-end infinite}@keyframes end{0%{opacity:0}44.414%{opacity:1}100%{opacity:1}}.screen{animation:screen 9.00s linear infinite}@keyframes screen{0%{opacity:0}3.335%{opacity:1}93.330%{opacity:1}100%{opacity:0}}
+</style>
+<g clip-path="url(#frame)">
+  <rect width="900" height="504" fill="#0a0e14"/>
+  <rect width="900" height="504" fill="url(#grid)"/>
+  <rect width="900" height="180" fill="url(#halo)"/>
+  <g font-size="54" font-weight="800" text-anchor="middle">
+    <text class="ab" x="450.0" y="86" fill="#ff2a6d">portscan-rs</text>
+    <text class="ab b" x="450.0" y="86" fill="#00e5ff">portscan-rs</text>
+    <text class="title" x="450.0" y="86" fill="url(#g)" filter="url(#glow)">portscan-rs</text>
+  </g>
+  <text class="tag" x="450.0" y="122" text-anchor="middle" fill="#c9d1d9" font-size="15" letter-spacing="1">⚡ 10 000 ports in under a second · pure Rust · zero deps</text>
+  <rect x="20" y="186" width="860" height="298" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="20" y="186" width="860" height="30" rx="12" fill="#161b22"/>
+  <rect x="20" y="204" width="860" height="12" fill="#161b22"/>
+  <circle cx="42" cy="201" r="5.5" fill="#ff5f57"/><circle cx="60" cy="201" r="5.5" fill="#febc2e"/><circle cx="78" cy="201" r="5.5" fill="#28c840"/>
+  <text x="450.0" y="206" text-anchor="middle" fill="#8b949e" font-size="12">42destin@lab: ~/portscan-rs</text>
+  <g class="screen"><text x="36" y="226" fill="#00d4ff" font-weight="700">$</text><text x="52.8" y="226" fill="#ffffff" textLength="344.4" lengthAdjust="spacing" font-weight="700">portscan-rs 10.10.13.37 -p 1-10000 -t 400</text><g class="ty"><rect x="52.8" y="210" width="356.8" height="22" fill="#0d1117"/><rect class="cur" x="53.8" y="212" width="8" height="17" fill="#00d4ff"/></g><g class="l0"><text x="36.0" y="248" fill="#00d4ff" textLength="25.2" lengthAdjust="spacing">[*]</text><text x="69.6" y="248" fill="#c9d1d9" textLength="520.8" lengthAdjust="spacing">scanning 10.10.13.37 (10.10.13.37) · 10000 ports · 400 threads</text></g><g class="l1"></g><g class="l2"><text x="36.0" y="292" fill="#8b949e" textLength="201.6" lengthAdjust="spacing">PORT      STATE  SERVICE</text></g><g class="l3"><text x="36.0" y="314" fill="#00ff9c" textLength="50.4" lengthAdjust="spacing" font-weight="700">22/tcp</text><text x="120.0" y="314" fill="#c9d1d9" textLength="84.0" lengthAdjust="spacing">open   ssh</text></g><g class="l4"><text x="36.0" y="336" fill="#00ff9c" textLength="50.4" lengthAdjust="spacing" font-weight="700">80/tcp</text><text x="120.0" y="336" fill="#c9d1d9" textLength="92.4" lengthAdjust="spacing">open   http</text></g><g class="l5"><text x="36.0" y="358" fill="#00ff9c" textLength="67.2" lengthAdjust="spacing" font-weight="700">3306/tcp</text><text x="120.0" y="358" fill="#c9d1d9" textLength="100.8" lengthAdjust="spacing">open   mysql</text></g><g class="l6"><text x="36.0" y="380" fill="#00ff9c" textLength="67.2" lengthAdjust="spacing" font-weight="700">6379/tcp</text><text x="120.0" y="380" fill="#c9d1d9" textLength="100.8" lengthAdjust="spacing">open   redis</text></g><g class="l7"><text x="36.0" y="402" fill="#00ff9c" textLength="67.2" lengthAdjust="spacing" font-weight="700">8080/tcp</text><text x="120.0" y="402" fill="#c9d1d9" textLength="126.0" lengthAdjust="spacing">open   http-alt</text></g><g class="l8"></g><g class="l9"><text x="36.0" y="446" fill="#00d4ff" textLength="25.2" lengthAdjust="spacing">[*]</text><text x="69.6" y="446" fill="#c9d1d9" textLength="184.8" lengthAdjust="spacing">done in 0.41s · 5 open</text></g><g class="end"><text x="36" y="468" fill="#00d4ff" font-weight="700">$</text><rect class="blink" x="52.8" y="454" width="8" height="17" fill="#00d4ff"/></g></g>
+  <rect class="sweep" width="900" height="80" fill="#00d4ff" opacity=".035"/>
+  <rect width="900" height="504" fill="url(#scan)"/>
+</g>
+<rect x="1" y="1" width="898" height="502" rx="15" fill="none" stroke="#00d4ff" stroke-opacity=".45" stroke-width="2"/>
+</svg>
